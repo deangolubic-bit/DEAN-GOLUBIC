@@ -1,0 +1,7 @@
+{
+  "name": "NWO NEXUS OS",
+  "description": "Central Command Interface for Dean Golubic. Integrates communication, publishing, finance, and alliance management into a single Nexus.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
